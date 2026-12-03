@@ -1,0 +1,21 @@
+{
+  "name": "MachineFailureTheme",
+  "dataColors": [
+    "#1F6F8B",
+    "#C8414B",
+    "#3F72AF",
+    "#E3A33B",
+    "#6A8E3F",
+    "#7A5C99",
+    "#3E8FB0",
+    "#A65E2E"
+  ],
+  "foreground": "#1F2A33",
+  "foregroundNeutralSecondary": "#5F6B76",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F3F5F7",
+  "tableAccent": "#1F6F8B",
+  "good": "#2E7D5B",
+  "neutral": "#E3A33B",
+  "bad": "#C8414B"
+}

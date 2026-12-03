@@ -1,0 +1,503 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Machines",
+        "lineageTag": "b4e98560-5bb8-4eee-977a-5f610d3d88f9",
+        "columns": [
+          {
+            "name": "UDI",
+            "dataType": "int64",
+            "sourceColumn": "UDI",
+            "lineageTag": "c164fc84-3cb3-40a4-8512-faf759153b8f",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Unique record identifier (1-10000)."
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "sourceColumn": "Product ID",
+            "lineageTag": "54f56f89-24ff-4a37-902b-d09fd5057e8e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Type",
+            "dataType": "string",
+            "sourceColumn": "Type",
+            "lineageTag": "3cd5badc-10dc-4dd7-8182-458bad0d10e2",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "description": "Product quality variant: L, M or H."
+          },
+          {
+            "name": "AirTempK",
+            "dataType": "double",
+            "sourceColumn": "AirTempK",
+            "lineageTag": "228e932a-aaf9-4a64-82db-05990bb8725e",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0.0",
+            "description": "Air temperature in kelvin."
+          },
+          {
+            "name": "ProcessTempK",
+            "dataType": "double",
+            "sourceColumn": "ProcessTempK",
+            "lineageTag": "a90071cc-e1af-4727-b126-51472b38cf62",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0.0",
+            "description": "Process temperature in kelvin."
+          },
+          {
+            "name": "RotationalSpeedRPM",
+            "dataType": "int64",
+            "sourceColumn": "RotationalSpeedRPM",
+            "lineageTag": "4ecc6aab-32fb-418a-b444-d760463c90d6",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "#,0",
+            "description": "Rotational speed in rpm."
+          },
+          {
+            "name": "TorqueNm",
+            "dataType": "double",
+            "sourceColumn": "TorqueNm",
+            "lineageTag": "79381e3f-39d9-41d9-9272-b93b95fcf18e",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0.0",
+            "description": "Torque in newton-metres."
+          },
+          {
+            "name": "ToolWearMin",
+            "dataType": "int64",
+            "sourceColumn": "ToolWearMin",
+            "lineageTag": "fab6e1df-04a2-4f0a-a19c-c93eb6188eba",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Tool wear in minutes."
+          },
+          {
+            "name": "MachineFailure",
+            "dataType": "int64",
+            "sourceColumn": "MachineFailure",
+            "lineageTag": "d3fa6516-f320-4670-af6e-a154439f47a0",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "1 if the record is labelled as a machine failure."
+          },
+          {
+            "name": "TWF",
+            "dataType": "int64",
+            "sourceColumn": "TWF",
+            "lineageTag": "03059801-6b0d-4d97-a6f3-8ab223e37c63",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Tool wear failure flag."
+          },
+          {
+            "name": "HDF",
+            "dataType": "int64",
+            "sourceColumn": "HDF",
+            "lineageTag": "c3791fe1-efb2-4350-a320-2ffa5044e3a6",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Heat dissipation failure flag."
+          },
+          {
+            "name": "PWF",
+            "dataType": "int64",
+            "sourceColumn": "PWF",
+            "lineageTag": "04e39087-24d9-44d0-be7f-ee16a8427ac4",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Power failure flag."
+          },
+          {
+            "name": "OSF",
+            "dataType": "int64",
+            "sourceColumn": "OSF",
+            "lineageTag": "968a51c0-14cb-4519-bcd7-150c8ce976f0",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Overstrain failure flag."
+          },
+          {
+            "name": "RNF",
+            "dataType": "int64",
+            "sourceColumn": "RNF",
+            "lineageTag": "7e19ffc8-b500-4a4c-8a61-619bcb938dde",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0",
+            "description": "Random failure flag."
+          },
+          {
+            "name": "FailureStatus",
+            "dataType": "string",
+            "sourceColumn": "FailureStatus",
+            "lineageTag": "4c1c9eaa-fb9b-427c-8e5d-7e45ce284d48",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "description": "Failed or Normal, derived from MachineFailure."
+          },
+          {
+            "name": "ProductType",
+            "dataType": "string",
+            "sourceColumn": "ProductType",
+            "lineageTag": "59e551e0-629f-4112-993b-720abc6e01f3",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "description": "Low, Medium or High, derived from Type."
+          },
+          {
+            "name": "ToolWearBand",
+            "dataType": "string",
+            "sourceColumn": "ToolWearBand",
+            "lineageTag": "221dc2bd-ea4d-4a92-860c-099cb61e6eaf",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "sortByColumn": "ToolWearBandOrder",
+            "description": "Analysis bin for tool wear; not a manufacturer limit."
+          },
+          {
+            "name": "ToolWearBandOrder",
+            "dataType": "int64",
+            "sourceColumn": "ToolWearBandOrder",
+            "lineageTag": "9d0d3018-2578-461d-9d4a-85c8f0e309b0",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "isHidden": true
+          },
+          {
+            "name": "TempDiffK",
+            "dataType": "double",
+            "sourceColumn": "TempDiffK",
+            "lineageTag": "72151cba-8e8c-4849-bc45-b4a415506233",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0.0",
+            "description": "Process temperature minus air temperature (K)."
+          },
+          {
+            "name": "PowerW",
+            "dataType": "double",
+            "sourceColumn": "PowerW",
+            "lineageTag": "6e193dd3-5795-4a97-b79b-fd3948804db8",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "#,0",
+            "description": "Mechanical power = torque x angular speed (W)."
+          },
+          {
+            "name": "StrainMinNm",
+            "dataType": "double",
+            "sourceColumn": "StrainMinNm",
+            "lineageTag": "369d3915-70ca-4bed-a30f-e197bbf8cf2a",
+            "summarizeBy": "average",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "#,0",
+            "description": "Tool wear x torque (min Nm), the overstrain indicator."
+          },
+          {
+            "name": "TorqueBand",
+            "dataType": "string",
+            "sourceColumn": "TorqueBand",
+            "lineageTag": "8065d7f4-5351-434e-acf6-026f76a464f3",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "sortByColumn": "TorqueBandOrder",
+            "description": "Analysis bin for torque."
+          },
+          {
+            "name": "TorqueBandOrder",
+            "dataType": "int64",
+            "sourceColumn": "TorqueBandOrder",
+            "lineageTag": "a6ef1c54-f232-4ed7-ab66-f41f958f547e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "isHidden": true
+          },
+          {
+            "name": "FailureMode",
+            "dataType": "string",
+            "sourceColumn": "FailureMode",
+            "lineageTag": "4cbdc351-ae99-4bf0-89f6-054df9e0baf3",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "description": "Single failure-mode label per record; 'Multiple modes' when more than one flag is set."
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Records",
+            "expression": "COUNTROWS(Machines)",
+            "formatString": "#,0",
+            "lineageTag": "a979887a-7108-493e-8e32-826a54d5fff6",
+            "description": "Number of records in the current filter context."
+          },
+          {
+            "name": "Failure Records",
+            "expression": "SUM(Machines[MachineFailure])",
+            "formatString": "#,0",
+            "lineageTag": "10610677-3bf5-41cd-a633-31c706d78dab",
+            "description": "Number of records labelled as machine failure."
+          },
+          {
+            "name": "Failure Rate",
+            "expression": "DIVIDE([Failure Records], [Total Records], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "259ce57b-5f9f-4beb-b76a-0a002cf561f2",
+            "description": "Failure Records divided by Total Records."
+          },
+          {
+            "name": "Average Tool Wear",
+            "expression": "AVERAGE(Machines[ToolWearMin])",
+            "formatString": "0.0",
+            "lineageTag": "e927406e-2a28-4c28-a4a8-ca19aac98813",
+            "description": "Mean tool wear in minutes."
+          },
+          {
+            "name": "Average Torque",
+            "expression": "AVERAGE(Machines[TorqueNm])",
+            "formatString": "0.0",
+            "lineageTag": "bb296b89-d000-4acb-8d36-0cf4f2da74f5",
+            "description": "Mean torque in Nm."
+          },
+          {
+            "name": "Average Power (W)",
+            "expression": "AVERAGE(Machines[PowerW])",
+            "formatString": "#,0",
+            "lineageTag": "d0147332-2991-45b5-bdf7-a4ebddde84fb",
+            "description": "Mean mechanical power in watts."
+          },
+          {
+            "name": "Average Temp Difference (K)",
+            "expression": "AVERAGE(Machines[TempDiffK])",
+            "formatString": "0.00",
+            "lineageTag": "bf111cad-8afa-4087-9214-bf4719909e76",
+            "description": "Mean of process minus air temperature."
+          },
+          {
+            "name": "Failed Records",
+            "expression": "CALCULATE(COUNTROWS(Machines), KEEPFILTERS(Machines[MachineFailure] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "2e7579dc-3170-425a-ad96-71ccc39e44b6",
+            "description": "Failure count that returns blank (not zero) for groups without failures."
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Machines",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(ProjectFolder & \"ai4i2020.csv\"), [Delimiter = \",\", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"UDI\", Int64.Type}, {\"Product ID\", type text}, {\"Type\", type text}, {\"Air temperature [K]\", type number}, {\"Process temperature [K]\", type number}, {\"Rotational speed [rpm]\", Int64.Type}, {\"Torque [Nm]\", type number}, {\"Tool wear [min]\", Int64.Type}, {\"Machine failure\", Int64.Type}, {\"TWF\", Int64.Type}, {\"HDF\", Int64.Type}, {\"PWF\", Int64.Type}, {\"OSF\", Int64.Type}, {\"RNF\", Int64.Type}}),",
+                "    #\"Removed Duplicates\" = Table.Distinct(#\"Changed Type\", {\"UDI\"}),",
+                "    #\"Renamed Columns\" = Table.RenameColumns(#\"Removed Duplicates\", {{\"Machine failure\", \"MachineFailure\"}, {\"Tool wear [min]\", \"ToolWearMin\"}, {\"Rotational speed [rpm]\", \"RotationalSpeedRPM\"}, {\"Torque [Nm]\", \"TorqueNm\"}, {\"Air temperature [K]\", \"AirTempK\"}, {\"Process temperature [K]\", \"ProcessTempK\"}}),",
+                "    #\"Added FailureStatus\" = Table.AddColumn(#\"Renamed Columns\", \"FailureStatus\", each if [MachineFailure] = 1 then \"Failed\" else \"Normal\", type text),",
+                "    #\"Added ProductType\" = Table.AddColumn(#\"Added FailureStatus\", \"ProductType\", each if [Type] = \"L\" then \"Low\" else if [Type] = \"M\" then \"Medium\" else if [Type] = \"H\" then \"High\" else \"Unknown\", type text),",
+                "    #\"Added ToolWearBand\" = Table.AddColumn(#\"Added ProductType\", \"ToolWearBand\", each if [ToolWearMin] < 100 then \"Low (<100 min)\" else if [ToolWearMin] < 200 then \"Medium (100-199 min)\" else \"High (200+ min)\", type text),",
+                "    #\"Added ToolWearBandOrder\" = Table.AddColumn(#\"Added ToolWearBand\", \"ToolWearBandOrder\", each if [ToolWearMin] < 100 then 1 else if [ToolWearMin] < 200 then 2 else 3, Int64.Type),",
+                "    #\"Added TempDiffK\" = Table.AddColumn(#\"Added ToolWearBandOrder\", \"TempDiffK\", each Number.Round([ProcessTempK] - [AirTempK], 1), type number),",
+                "    #\"Added PowerW\" = Table.AddColumn(#\"Added TempDiffK\", \"PowerW\", each Number.Round([TorqueNm] * [RotationalSpeedRPM] * 2 * Number.PI / 60, 1), type number),",
+                "    #\"Added StrainMinNm\" = Table.AddColumn(#\"Added PowerW\", \"StrainMinNm\", each [ToolWearMin] * [TorqueNm], type number),",
+                "    #\"Added TorqueBand\" = Table.AddColumn(#\"Added StrainMinNm\", \"TorqueBand\", each if [TorqueNm] < 20 then \"<20 Nm\" else if [TorqueNm] < 30 then \"20-30 Nm\" else if [TorqueNm] < 40 then \"30-40 Nm\" else if [TorqueNm] < 50 then \"40-50 Nm\" else if [TorqueNm] < 60 then \"50-60 Nm\" else \"60+ Nm\", type text),",
+                "    #\"Added TorqueBandOrder\" = Table.AddColumn(#\"Added TorqueBand\", \"TorqueBandOrder\", each if [TorqueNm] < 20 then 1 else if [TorqueNm] < 30 then 2 else if [TorqueNm] < 40 then 3 else if [TorqueNm] < 50 then 4 else if [TorqueNm] < 60 then 5 else 6, Int64.Type),",
+                "    #\"Added FailureMode\" = Table.AddColumn(#\"Added TorqueBandOrder\", \"FailureMode\", each",
+                "        let flags = [TWF] + [HDF] + [PWF] + [OSF] + [RNF] in",
+                "        if [MachineFailure] = 0 then (if flags > 0 then \"RNF flag only (no failure)\" else \"No failure\")",
+                "        else if flags = 0 then \"Unlabelled failure\"",
+                "        else if flags > 1 then \"Multiple modes\"",
+                "        else if [TWF] = 1 then \"Tool wear (TWF)\"",
+                "        else if [HDF] = 1 then \"Heat dissipation (HDF)\"",
+                "        else if [PWF] = 1 then \"Power (PWF)\"",
+                "        else if [OSF] = 1 then \"Overstrain (OSF)\"",
+                "        else \"Random (RNF)\", type text)",
+                "in",
+                "    #\"Added FailureMode\""
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "name": "ProjectFolder",
+        "kind": "m",
+        "expression": "\"C:\\Machine_Failure_Project\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "lineageTag": "e7d39c9f-948e-4507-8702-090ed8a0420e",
+        "description": "Folder that contains ai4i2020.csv. Must end with a backslash.",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"ProjectFolder\", \"Machines\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
